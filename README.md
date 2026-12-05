@@ -15,7 +15,11 @@
 
 ## 📺 宣传视频
 
-[▶️ myHotpot 宣传视频](https://youtu.be/aN8w4Bd1uyo)
+<p align="center">
+  <a href="https://youtu.be/aN8w4Bd1uyo">
+    <img src="https://i.ytimg.com/vi/aN8w4Bd1uyo/maxresdefault.jpg" alt="myHotpot 宣传视频" width="640" style="border-radius: 16px;">
+  </a>
+</p>
 
 ## 🥘 这是什么锅底
 
